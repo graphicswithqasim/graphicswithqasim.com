@@ -1,0 +1,86 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #d1cafa;
+    color: #ffffff;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 50px;
+    background: rgb(0, 0, 0);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.logo {
+    height: 120px;
+}
+
+nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: bold;
+}
+
+/* HERO */
+.hero {
+    display: flex;
+    align-items: center;
+    padding: 80px 50px;
+    background: linear-gradient(to right, #0acffe, #495aff);
+    color: rgb(0, 0, 0);
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.hero-text h1 span {
+    color: #ffffff;
+}
+
+.hero-img img {
+    width: 450px;
+    border-radius: 20px;
+}
+
+/* ABOUT */
+.about, .skills, .contact {
+    padding: 70px 50px;
+    background: rgb(112, 112, 112);
+    margin: 40px 0;
+}
+
+/* WORK */
+.work {
+    padding: 70px 50px;
+    background: #7d7d7e;
+}
+
+.gallery {
+    display: flex;
+    gap: 20px;
+}
+
+.gallery img {
+    width: 30%;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #333;
+    color: white;
+}
+
